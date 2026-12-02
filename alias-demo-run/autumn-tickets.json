@@ -1,0 +1,13 @@
+[
+  {
+    "schema": "alias-public-ticket/v1",
+    "scope_id": "autumn",
+    "exhibition_label": "秋展",
+    "alias": "autumn-A001",
+    "locations": [
+      "A1#p1"
+    ],
+    "ticket_id": "c57c04f12b9e8554081cfa445f4e5c7c",
+    "mac": "3b8f0f0bf79863ba775fd4b08b5d5f77b54b47c7a471decebfcbab7750228fe7"
+  }
+]

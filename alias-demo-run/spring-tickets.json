@@ -1,0 +1,14 @@
+[
+  {
+    "schema": "alias-public-ticket/v1",
+    "scope_id": "spring",
+    "exhibition_label": "春展",
+    "alias": "M",
+    "locations": [
+      "A1#p1",
+      "A1#p2"
+    ],
+    "ticket_id": "8afbc0362cea875c0ecf7738b490f2fb",
+    "mac": "4652b434458cc06b8c47098ea197434dab029c9ea5f1f7e35c95070ef0d3d796"
+  }
+]

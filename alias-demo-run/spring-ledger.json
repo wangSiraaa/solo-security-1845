@@ -1,0 +1,64 @@
+[
+  {
+    "index": 1,
+    "volume_id": "V1",
+    "kind": "allocate",
+    "payload": {
+      "batch_id": "B-v1",
+      "show_id": "show-001",
+      "version": "v1",
+      "inner_person": "p_host",
+      "alias": "M",
+      "seat_keys": [
+        [
+          "甲站",
+          "X"
+        ],
+        [
+          "乙站",
+          "Y"
+        ]
+      ],
+      "locations": [
+        "A1#p1",
+        "A1#p2"
+      ],
+      "fixed": true
+    },
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "entry_hash": "afce09a2dfc00d7e75dcfd365a39692573de50bbc2650f12a034af1bebdd3b05"
+  },
+  {
+    "index": 2,
+    "volume_id": "V1",
+    "kind": "sign",
+    "payload": {
+      "batch_id": "B-v1"
+    },
+    "prev_hash": "afce09a2dfc00d7e75dcfd365a39692573de50bbc2650f12a034af1bebdd3b05",
+    "entry_hash": "358ea42057b94ea6a9b48148523b832a4f6fef03e9c05c5865c4ca2e016ad1cf"
+  },
+  {
+    "index": 3,
+    "volume_id": "V1",
+    "kind": "seal",
+    "payload": {
+      "reason": "开幕换届，封存第一卷"
+    },
+    "prev_hash": "358ea42057b94ea6a9b48148523b832a4f6fef03e9c05c5865c4ca2e016ad1cf",
+    "entry_hash": "493798b35de653cb10372d845f6ffcb272edb8a780082f4b13d22f2e747e59c4"
+  },
+  {
+    "index": 4,
+    "volume_id": "V2",
+    "kind": "reserve",
+    "payload": {
+      "batch_id": "B-next-term",
+      "reservation_id": "R-2",
+      "inner_person": "p_indie",
+      "alias": "spring-A002"
+    },
+    "prev_hash": "493798b35de653cb10372d845f6ffcb272edb8a780082f4b13d22f2e747e59c4",
+    "entry_hash": "5e94460f4bd912385a90e76f42e2029aac85915b6ed324a8f618d56fb3db1a7c"
+  }
+]

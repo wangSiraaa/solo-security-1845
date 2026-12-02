@@ -21,5 +21,9 @@ echo "== Separate-process CLI scenario =="
 bash examples/scenario.sh /workspace/cli-run
 
 echo
+echo "== Teaching pseudonym-service scenario =="
+python3 -m collab_editor alias-demo --root /workspace/alias-demo-run
+
+echo
 echo "Privacy audit and all scenarios passed."
-echo "See /workspace/demo-run/DEMO-REPORT.md and /workspace/cli-run/audit.json"
+echo "See /workspace/demo-run/DEMO-REPORT.md, /workspace/alias-demo-run/ALIAS-REPORT.md and /workspace/cli-run/audit.json"

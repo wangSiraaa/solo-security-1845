@@ -106,6 +106,12 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("demo", help="run the built-in end-to-end scenario")
     p.add_argument("--root", default="demo-run")
 
+    p = sub.add_parser(
+        "alias-demo",
+        help="run the teaching pseudonym-service scenario and write its report",
+    )
+    p.add_argument("--root", default="alias-demo-run")
+
     return parser
 
 
@@ -130,6 +136,19 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         report = run_demo(Path(args.root))
         _print_json(report)
         return 0 if report.get("ok") else 1
+
+    if args.command == "alias-demo":
+        from .aliases.demo import run_demo
+
+        scenario = run_demo(Path(args.root))
+        _print_json(
+            {
+                "ok": True,
+                "check_count": len(scenario.checks),
+                "report": str(Path(args.root) / "ALIAS-REPORT.md"),
+            }
+        )
+        return 0
 
     if args.command == "audit":
         findings = scan_for_leaks(args.external, args.canary)
